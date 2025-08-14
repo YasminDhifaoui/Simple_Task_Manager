@@ -5,7 +5,7 @@ from .models import Task
 class TaskListSerializer(serializers.ModelSerializer):
     class Meta:
         model = Task
-        fields = ['id', 'task_title', 'is_completed', 'created_at']
+        fields = ['id', 'task_title', 'task_description', 'is_completed', 'created_at']
 
 
 class TaskDetailSerializer(serializers.ModelSerializer):
@@ -23,7 +23,7 @@ class TaskCreateSerializer(serializers.ModelSerializer):
 class TaskUpdateSerializer(serializers.ModelSerializer):
     class Meta:
         model = Task
-        fields = ['task_title', 'task_description', 'is_completed']
+        fields = ['id','task_title', 'task_description', 'is_completed', 'created_at']
 
 class TaskDeleteSerializer(serializers.ModelSerializer):
     class Meta:

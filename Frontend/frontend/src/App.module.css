@@ -1,0 +1,57 @@
+ body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #DAF1DE 0%,    /* light mint at top */
+    #8EB69B 20%,
+    #235347 40%,
+    #163832 60%,
+    #0B2B26 80%,
+    #051F20 100%   /* darkest at bottom */
+  );
+
+
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.header {
+  color: #111827;           /* professional dark black/gray */
+  text-align: center;        /* center horizontally */
+  font-family: "Inter", "Roboto", sans-serif;  /* modern professional font */
+  font-size: 2.5rem;         /* large and prominent */
+  font-weight: 700;          /* bold heading */
+  margin-bottom: 2rem;       /* space below header */
+  letter-spacing: 1px;       /* subtle spacing for a polished look */
+}
+
+
+.topBar {
+  margin-bottom: 1rem;
+}
+
+.main {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap; /* responsive stacking */
+}
+
+.formContainer {
+  flex: 1 1 300px; /* min width 300px, grows to fit */
+  max-width: 500px;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.listContainer {
+  flex: 2 1 200px;
+  width: 400px;
+  margin-right: 80px;
+  margin-left: 60px;
+}

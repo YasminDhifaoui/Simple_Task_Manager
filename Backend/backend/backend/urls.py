@@ -19,5 +19,6 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    #the task manager urls
     path('api/', include('task_manager.urls')),
 ]
